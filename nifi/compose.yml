@@ -97,19 +97,19 @@ volumes:
     driver: local # Define the driver and options under the volume name
     driver_opts:
       type: none
-      device: /home/patrick/Téléchargements/ressources/mysql
+      device: C:\Users\A\Desktop\Master_IA\Master2IA\Technology Big Data\ressources\mysql
       o: bind
   minio_data:
     driver: local # Define the driver and options under the volume name
     driver_opts:
       type: none
-      device: /home/patrick/Téléchargements/ressources/minio
+      device: C:\Users\A\Desktop\Master_IA\Master2IA\Technology Big Data\ressources\minio
       o: bind
   share_data:
     driver: local # Define the driver and options under the volume name
     driver_opts:
       type: none
-      device: /home/patrick/Téléchargements/ressources/share_folder
+      device: C:\Users\A\Desktop\Master_IA\Master2IA\Technology Big Data\ressources\share_folder
       o: bind
 
 networks:
